@@ -1,6 +1,18 @@
 Fake Job Detection Using Machine Learning
 
 Project Overview
+Fake-job-detection-using-ML/
+│
+├── screenshots/
+│   ├── Dashborad.png
+│   ├── Detectjob.png
+│   └── Veryfyjob-url.png
+│
+├── app.py
+├── modules/
+├── models/
+├── dataset/
+└── README.md
 
 Fake Job Detection is a Machine Learning-based application designed to identify fraudulent job postings and help job seekers avoid online recruitment scams.
 
