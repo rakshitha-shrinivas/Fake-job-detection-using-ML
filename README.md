@@ -196,7 +196,7 @@ http://127.0.0.1:5000/
 - Recruitment fraud awareness.
 - Employment verification systems.
 
-  ## 🌐 Live Demo
+## 🌐 Live Demo
 
 **Try FakeGuard here:**
 
