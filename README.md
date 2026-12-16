@@ -196,6 +196,14 @@ http://127.0.0.1:5000/
 - Recruitment fraud awareness.
 - Employment verification systems.
 
+  ## 🌐 Live Demo
+
+**Try FakeGuard here:**
+
+https://fakeguard-yygw.onrender.com/
+
+A Machine Learning-based web application for detecting potentially fraudulent job postings.
+
 ## 👩‍💻 Author
 
 **Rakshitha S.**
